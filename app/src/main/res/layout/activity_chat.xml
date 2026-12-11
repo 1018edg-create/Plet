@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F6F8FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="#1D1E3A" android:padding="12dp" android:gravity="center_vertical">
+        <Button android:id="@+id/backBtn" android:layout_width="wrap_content" android:layout_height="56dp" android:text="← Назад" android:textSize="18sp" android:textStyle="bold" android:backgroundTint="#2878C8" android:textColor="#FFFFFF"/>
+        <TextView android:id="@+id/chatTitleText" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Собеседник" android:textSize="24sp" android:textStyle="bold" android:textColor="#FFFFFF" android:paddingStart="16dp"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="5dp" android:background="#D63826" />
+    <ScrollView android:id="@+id/chatScrollView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="12dp">
+        <LinearLayout android:id="@+id/messagesContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="#FFFFFF" android:padding="10dp" android:gravity="center_vertical">
+        <EditText android:id="@+id/messageInput" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:hint="Написать письмо..." android:textSize="20sp" android:background="@drawable/bg_envelope_card" android:padding="12dp"/>
+        <Button android:id="@+id/sendBtn" android:layout_width="wrap_content" android:layout_height="64dp" android:text="ОТПР." android:textSize="18sp" android:textStyle="bold" android:backgroundTint="#D63826" android:textColor="#FFFFFF" android:layout_marginStart="8dp"/>
+    </LinearLayout>
+</LinearLayout>

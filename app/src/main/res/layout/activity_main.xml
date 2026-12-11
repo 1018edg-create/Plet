@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F6F8FA" android:padding="16dp">
+    <ScrollView android:id="@+id/welcomeLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="12dp" android:paddingBottom="16dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Добро пожаловать в Plet!" android:textSize="28sp" android:textStyle="bold" android:textColor="#1D1E3A" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Это простой чат для общения с родными. Настроить его нужно всего один раз:" android:textSize="20sp" android:textColor="#1D1E3A" android:layout_marginBottom="16dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_envelope_card" android:padding="18dp" android:layout_marginBottom="20dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Шаг 1. Укажите вашу почту" android:textSize="21sp" android:textStyle="bold" android:textColor="#2878C8"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Напишите свой адрес на Яндексе (например, ivan@yandex.ru)." android:textSize="19sp" android:textColor="#1D1E3A" android:layout_marginBottom="16dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Шаг 2. Возьмите код-ключ" android:textSize="21sp" android:textStyle="bold" android:textColor="#2878C8"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Нажмите синюю кнопку — откроется Яндекс. Создайте там временный код для почты и скопируйте его." android:textSize="19sp" android:textColor="#1D1E3A" android:layout_marginBottom="16dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Шаг 3. Вставьте код и войдите" android:textSize="21sp" android:textStyle="bold" android:textColor="#2878C8"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Нажмите кнопку «Вставить» и красную кнопку входа. Больше вводить пароль не придётся!" android:textSize="19sp" android:textColor="#1D1E3A"/>
+            </LinearLayout>
+            <Button android:id="@+id/startSetupBtn" android:layout_width="match_parent" android:layout_height="76dp" android:text="ПОНЯТНО, НАЧАТЬ" android:textSize="22sp" android:textStyle="bold" android:backgroundTint="#D63826" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:id="@+id/setupLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:visibility="gone">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Вход в Plet" android:textSize="28sp" android:textStyle="bold" android:textColor="#1D1E3A" android:layout_marginBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Ваша почта на Яндексе:" android:textSize="20sp" android:textStyle="bold" android:textColor="#1D1E3A"/>
+        <EditText android:id="@+id/emailInput" android:layout_width="match_parent" android:layout_height="64dp" android:hint="ivan@yandex.ru" android:inputType="textEmailAddress" android:textSize="22sp" android:background="@drawable/bg_envelope_card" android:padding="12dp" android:layout_marginBottom="16dp"/>
+        <Button android:id="@+id/openYandexBtn" android:layout_width="match_parent" android:layout_height="72dp" android:text="Получить код доступа в Яндексе" android:textSize="19sp" android:textStyle="bold" android:backgroundTint="#2878C8" android:textColor="#FFFFFF" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Вставьте полученный код:" android:textSize="20sp" android:textStyle="bold" android:textColor="#1D1E3A"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="20dp">
+            <EditText android:id="@+id/passwordInput" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1" android:hint="Код из Яндекса" android:textSize="22sp" android:background="@drawable/bg_envelope_card" android:padding="12dp"/>
+            <Button android:id="@+id/pasteBtn" android:layout_width="wrap_content" android:layout_height="64dp" android:text="Вставить" android:textSize="18sp" android:textStyle="bold" android:backgroundTint="#1D1E3A" android:textColor="#FFFFFF" android:layout_marginStart="8dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/loginBtn" android:layout_width="match_parent" android:layout_height="76dp" android:text="ВОЙТИ В PLET" android:textSize="24sp" android:textStyle="bold" android:backgroundTint="#D63826" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/showHelpBtn" android:layout_width="match_parent" android:layout_height="52dp" android:text="Показать инструкцию ещё раз" android:textSize="17sp" android:backgroundTint="#E2E8F0" android:textColor="#1D1E3A" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/webViewLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:visibility="gone">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF3CD" android:padding="12dp" android:text="1. Войдите в Яндекс. 2. Нажмите «Создать пароль» и выберите «Почта». 3. Скопируйте пароль и нажмите кнопку внизу." android:textColor="#1D1E3A" android:textSize="18sp" android:textStyle="bold" />
+        <WebView android:id="@+id/yandexWebView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+        <Button android:id="@+id/doneWebBtn" android:layout_width="match_parent" android:layout_height="72dp" android:text="Я СКОПИРОВАЛ КОД (ВЕРНУТЬСЯ)" android:textSize="18sp" android:textStyle="bold" android:backgroundTint="#2878C8" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</LinearLayout>
